@@ -32,7 +32,7 @@ const servicesMenu = [
         label: 'Demand Generation',
         to: '/demand-generation',
         icon: '📈',
-        desc: 'Build awareness and drive sustainable revenue pipeline',
+        desc: 'Generate qualified leads, book meetings and build a strong sales pipeline',
     },
     {
         label: 'Exhibitors Data',

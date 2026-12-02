@@ -51,7 +51,7 @@ const DemandGeneration = () => {
                                 transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
                             >
                                 <h1 style={{ fontSize: '50px', lineHeight: '1.1' }}>B2B Demand Generation Services</h1>
-                                <p>Data Marketics powers B2B demand generation with precise data insights and qualified leads, helping businesses drive awareness, engage decision-makers, and achieve sustainable revenue growth.</p>
+                                <p>Data Marketics delivers B2B demand generation services through accurate data insights and targeted campaigns, helping businesses build awareness, generate qualified leads, book meetings with key decision-makers, and drive sustainable revenue growth.</p>
                                 <div className="space30"></div>
                                 <div className="hero-btns">
                                     <Link to="/contact" className="theme-btn2">Contact Us</Link>

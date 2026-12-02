@@ -630,6 +630,11 @@ a:hover {
     -webkit-box-orient: vertical;
 }
 
+/* Demand Generation's description needs three lines to show in full. */
+.dm-mega-item[href="/demand-generation"] .dm-mega-item-desc {
+    -webkit-line-clamp: 3;
+}
+
 /* Right arrow */
 .dm-mega-item-arrow {
     font-size: 18px;
