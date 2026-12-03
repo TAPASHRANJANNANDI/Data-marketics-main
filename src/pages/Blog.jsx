@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import { motion } from 'framer-motion';
 import { ArrowRight, Calendar, Clock } from 'lucide-react';
 import blogs from '../data/blogs';
@@ -28,17 +29,10 @@ export default function Blog() {
 
     return (
         <>
+            <SEO page="blog" />
             <Helmet>
-                <title>B2B Lead Generation and Data Insights Blog | Data Marketics</title>
-                <meta name="description" content="Explore insights on lead generation, prospecting, business data, demand generation, sales strategies and marketing trends from Data Marketics." />
-                <meta name="keywords" content="B2B lead generation blog, B2B prospecting data, B2B sales leads, B2B data provider, demand generation" />
-                <link rel="canonical" href="https://datamarketics.com/blog" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Data Marketics Blog | B2B Data & Lead Generation Insights" />
-                <meta property="og:description" content="Practical guides, playbooks, and insights on B2B lead generation, demand generation, intent data, and sales pipeline growth." />
-                <meta property="og:url" content="https://datamarketics.com/blog" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Data Marketics Blog | B2B Data & Lead Generation Insights" />
+                <meta name="twitter:title" content="Data Marketics Blog | B2B Data and Lead Generation Insights" />
                 <meta name="twitter:description" content="Practical guides, playbooks, and insights on B2B lead generation, demand generation, intent data, and sales pipeline growth." />
                 <script type="application/ld+json">{pageSchema('/blog')}</script>
             </Helmet>

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../../seo/SEO';
 import DancingChart from '../../components/DancingChart';
 import { pageSchema } from '../../data/schema';
 
@@ -61,17 +62,10 @@ const TechnologyIndustry = () => {
 
     return (
         <>
+            <SEO page="technology" />
             <Helmet>
-                <title>Technology Leads and Contact Data | Data Marketics</title>
-                <meta name="description" content="Reach technology companies and key decision-makers with targeted contact data, company profiles and lead generation solutions for sales and marketing teams." />
-                <meta name="keywords" content="technology leads, technology database, technology contact list, B2B contact database, B2B Company profile" />
-                <link rel="canonical" href="https://datamarketics.com/industries/technology" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Technology Industry B2B Data & Demand Generation" />
-                <meta property="og:description" content="Generate qualified technology leads with accurate B2B databases and demand generation solutions." />
-                <meta property="og:url" content="https://datamarketics.com/industries/technology" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Technology Industry B2B Data & Demand Generation" />
+                <meta name="twitter:title" content="Technology Industry B2B Data and Demand Generation" />
                 <meta name="twitter:description" content="Generate qualified technology leads with accurate B2B databases and demand generation solutions." />
                 <script type="application/ld+json">{pageSchema('/industries/technology', { faqs })}</script>
             </Helmet>

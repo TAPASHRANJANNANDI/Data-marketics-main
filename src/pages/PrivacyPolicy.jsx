@@ -21,6 +21,13 @@ const PrivacyPolicy = () => {
                 <meta name="description" content="Read the Data Marketics privacy policy to understand how we collect, use, protect and manage information when you use our website and services." />
                 <meta name="keywords" content="Data Marketics privacy policy, privacy policy, data privacy" />
                 <link rel="canonical" href="https://datamarketics.com/privacy-policy" />
+                <meta property="og:type" content="website" />
+                <meta property="og:title" content="Privacy Policy | Data Marketics" />
+                <meta property="og:description" content="Read the Data Marketics privacy policy to understand how we collect, use, protect and manage information when you use our website and services." />
+                <meta property="og:url" content="https://datamarketics.com/privacy-policy" />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content="Privacy Policy | Data Marketics" />
+                <meta name="twitter:description" content="Read the Data Marketics privacy policy to understand how we collect, use, protect and manage information when you use our website and services." />
                 <script type="application/ld+json">{pageSchema('/privacy-policy')}</script>
             </Helmet>
 

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
@@ -48,15 +49,8 @@ const DataEnrichment = () => {
 
     return (
         <>
+            <SEO page="dataEnrichment" />
             <Helmet>
-                <title>Data Enrichment Services | Data Marketics</title>
-                <meta name="description" content="Improve company and contact records with data enrichment services that help update, complete and enhance prospect information for more effective sales outreach." />
-                <meta name="keywords" content="B2B data enrichment, data enrichment services, B2B data services, B2B Company profile, company database with emails" />
-                <link rel="canonical" href="https://datamarketics.com/data-enrichment" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Data Enrichment Services | Improve CRM Data Accuracy" />
-                <meta property="og:description" content="Enhance your CRM with accurate and enriched B2B contact data to improve campaign performance." />
-                <meta property="og:url" content="https://datamarketics.com/data-enrichment" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Data Enrichment Services | Improve CRM Data Accuracy" />
                 <meta name="twitter:description" content="Enhance your CRM with accurate and enriched B2B contact data to improve campaign performance." />

@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../../seo/SEO';
 import DancingChart from '../../components/DancingChart';
 import { pageSchema } from '../../data/schema';
 
@@ -62,17 +63,10 @@ const HealthcareIndustry = () => {
 
     return (
         <>
+            <SEO page="healthcare" />
             <Helmet>
-                <title>Healthcare Leads and Business Data | Data Marketics</title>
-                <meta name="description" content="Find healthcare companies and decision-makers with targeted contact data, verified leads and prospecting solutions built for healthcare sales and marketing teams." />
-                <meta name="keywords" content="healthcare leads, healthcare database, healthcare contact list, verified B2B leads, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/industries/healthcare" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Healthcare B2B Data & Lead Generation Solutions" />
-                <meta property="og:description" content="Drive healthcare marketing success using accurate B2B data, intent insights, and demand generation." />
-                <meta property="og:url" content="https://datamarketics.com/industries/healthcare" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Healthcare B2B Data & Lead Generation Solutions" />
+                <meta name="twitter:title" content="Healthcare B2B Data and Lead Generation Solutions" />
                 <meta name="twitter:description" content="Drive healthcare marketing success using accurate B2B data, intent insights, and demand generation." />
                 <script type="application/ld+json">{pageSchema('/industries/healthcare', { faqs })}</script>
             </Helmet>

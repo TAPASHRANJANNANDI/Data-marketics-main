@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
@@ -51,15 +52,8 @@ const B2BLeadGeneration = () => {
 
     return (
         <>
+            <SEO page="leadGeneration" />
             <Helmet>
-                <title>B2B Lead Generation Services | Data Marketics</title>
-                <meta name="description" content="Generate qualified prospects with verified leads, targeted contact data and prospecting solutions that help sales teams build a stronger and more consistent pipeline." />
-                <meta name="keywords" content="B2B lead generation services, B2B leads provider, B2B sales leads, verified B2B leads, targeted B2B leads, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/b2b-lead-generation" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="B2B Lead Generation Services | Verified Sales Leads" />
-                <meta property="og:description" content="Reach verified decision-makers with targeted B2B lead generation services designed to improve sales conversions." />
-                <meta property="og:url" content="https://datamarketics.com/b2b-lead-generation" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="B2B Lead Generation Services | Verified Sales Leads" />
                 <meta name="twitter:description" content="Reach verified decision-makers with targeted B2B lead generation services designed to improve sales conversions." />

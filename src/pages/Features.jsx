@@ -1,6 +1,7 @@
 import { faqs } from '../data/featuresFaqs.js';
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import { Link } from 'react-router-dom';
 import { ChevronDown, ChevronUp, ShieldCheck, Award, Layers, HeartHandshake, ArrowRight } from 'lucide-react';
 
@@ -138,17 +139,10 @@ const Features = () => {
 
     return (
         <>
+            <SEO page="features" />
             <Helmet>
-                <title>Data and Lead Generation Features | Data Marketics</title>
-                <meta name="description" content="Explore features for contact databases, company profiles, business email lists, prospecting data and targeted leads designed to support smarter sales outreach." />
-                <meta name="keywords" content="B2B contact database, business email list, B2B email list, company database with emails, B2B Company profile, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/features" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="B2B Marketing Features | Verified Data, Intent Data & Lead Solutions" />
-                <meta property="og:description" content="Explore Data Marketics features including verified B2B databases, intent data, data enrichment, lead generation, and demand generation solutions." />
-                <meta property="og:url" content="https://datamarketics.com/features" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="B2B Marketing Features | Verified Data, Intent Data & Lead Solutions" />
+                <meta name="twitter:title" content="B2B Marketing Features | Verified Data, Intent Data and Lead Solutions" />
                 <meta name="twitter:description" content="Explore Data Marketics features including verified B2B databases, intent data, data enrichment, lead generation, and demand generation solutions." />
                 <script type="application/ld+json">{pageSchema('/features', { faqs: faqs.map(f => ({ q: f.question, a: f.answer })) })}</script>
             </Helmet>

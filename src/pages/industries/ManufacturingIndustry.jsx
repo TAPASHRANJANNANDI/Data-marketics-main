@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../../seo/SEO';
 import DancingChart from '../../components/DancingChart';
 import { pageSchema } from '../../data/schema';
 
@@ -69,17 +70,10 @@ const ManufacturingIndustry = () => {
 
     return (
         <>
+            <SEO page="manufacturing" />
             <Helmet>
-                <title>Manufacturing Leads and Company Data | Data Marketics</title>
-                <meta name="description" content="Find manufacturing companies and decision-makers using company data, contact information and targeted prospecting solutions for effective sales outreach." />
-                <meta name="keywords" content="manufacturing leads, manufacturing database, manufacturing contact list, B2B contact database, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/industries/manufacturing" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Manufacturing Lead Generation & B2B Data Solutions" />
-                <meta property="og:description" content="Connect with manufacturing decision-makers through verified B2B data and targeted lead generation." />
-                <meta property="og:url" content="https://datamarketics.com/industries/manufacturing" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Manufacturing Lead Generation & B2B Data Solutions" />
+                <meta name="twitter:title" content="Manufacturing Lead Generation and B2B Data Solutions" />
                 <meta name="twitter:description" content="Connect with manufacturing decision-makers through verified B2B data and targeted lead generation." />
                 <script type="application/ld+json">{pageSchema('/industries/manufacturing', { faqs })}</script>
             </Helmet>

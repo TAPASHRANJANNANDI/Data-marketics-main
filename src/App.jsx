@@ -20,6 +20,8 @@ import BlogPost from './pages/BlogPost';
 import NotFound from './pages/NotFound';
 
 import ScrollToTop from './components/ScrollToTop';
+import SocialImage from './seo/SocialImage';
+import DefaultRobots from './seo/DefaultRobots';
 import ChatBot from './pages/ChatBot';
 import LeadPopup from './components/LeadPopup';
 
@@ -35,6 +37,8 @@ function App() {
         <>
             <Layout>
                 <ScrollToTop />
+                <DefaultRobots />
+                <SocialImage />
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/about-us" element={<About />} />

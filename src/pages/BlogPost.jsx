@@ -7,6 +7,8 @@ import blogs, { getBlogBySlug, shareImageFor } from '../data/blogs';
 import { RelatedServices } from '../components/RelatedLinks';
 import BlogCommentForm from '../components/BlogCommentForm';
 import { ORG_ID, WEBSITE_ID, LOGO_URL, breadcrumbNode } from '../data/schema';
+import SEO from '../seo/SEO';
+import { seoData } from '../seo/seoData';
 
 function formatDate(iso) {
     try {
@@ -224,6 +226,9 @@ export default function BlogPost() {
 
     const related = blogs.filter(b => b.slug !== post.slug).slice(0, 3);
     const canonical = `https://datamarketics.com/blog/${post.slug}`;
+    // Posts listed in seoData take their title, description, keywords,
+    // canonical and Open Graph text from there; other posts use blogs.js.
+    const seoKey = Object.keys(seoData).find(key => seoData[key].path === `/blog/${post.slug}`);
 
     // BlogPosting JSON-LD for richer search results.
     // The Organization and WebSite nodes are defined site-wide in index.html.
@@ -258,15 +263,21 @@ export default function BlogPost() {
 
     return (
         <>
+            {seoKey ? (
+                <SEO page={seoKey} />
+            ) : (
+                <Helmet>
+                    <title>{post.metaTitle}</title>
+                    <meta name="description" content={post.metaDescription} />
+                    <meta name="keywords" content={post.metaKeywords} />
+                    <link rel="canonical" href={canonical} />
+                    <meta property="og:type" content="article" />
+                    <meta property="og:title" content={post.title} />
+                    <meta property="og:description" content={post.metaDescription} />
+                    <meta property="og:url" content={canonical} />
+                </Helmet>
+            )}
             <Helmet>
-                <title>{post.metaTitle}</title>
-                <meta name="description" content={post.metaDescription} />
-                <meta name="keywords" content={post.metaKeywords} />
-                <link rel="canonical" href={canonical} />
-                <meta property="og:type" content="article" />
-                <meta property="og:title" content={post.title} />
-                <meta property="og:description" content={post.metaDescription} />
-                <meta property="og:url" content={canonical} />
                 <meta property="og:image" content={`https://datamarketics.com${shareImageFor(post)}`} />
                 <meta property="article:published_time" content={post.date} />
                 <meta name="twitter:card" content="summary_large_image" />

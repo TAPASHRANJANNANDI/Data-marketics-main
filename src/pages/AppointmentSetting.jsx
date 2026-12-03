@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
@@ -51,15 +52,8 @@ const AppointmentSetting = () => {
 
     return (
         <>
+            <SEO page="appointmentSetting" />
             <Helmet>
-                <title>Appointment Setting Services | Data Marketics</title>
-                <meta name="description" content="Connect your sales team with qualified prospects through targeted outreach and appointment setting services designed to create meaningful sales conversations." />
-                <meta name="keywords" content="B2B appointment setting, appointment setting services, B2B sales leads, B2B leads provider, targeted B2B leads" />
-                <link rel="canonical" href="https://datamarketics.com/appointment-setting" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Appointment Setting Services | Connect with Decision-Makers" />
-                <meta property="og:description" content="Book qualified sales meetings with targeted appointment setting services from Data Marketics." />
-                <meta property="og:url" content="https://datamarketics.com/appointment-setting" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Appointment Setting Services | Connect with Decision-Makers" />
                 <meta name="twitter:description" content="Book qualified sales meetings with targeted appointment setting services from Data Marketics." />

@@ -8,6 +8,7 @@ import icon3 from '../assets/img/icons/work5-icon3.png';
 import icon4 from '../assets/img/icons/work5-icon4.png';
 import { Link } from 'react-router-dom';
 import {Helmet} from 'react-helmet';
+import SEO from '../seo/SEO';
 import { pageSchema } from '../data/schema';
 
 // Corporate stock imagery (Unsplash CDN) — used in the service tabs to show
@@ -102,17 +103,10 @@ const Services = () => {
 
     return (
         <>
+         <SEO page="services" />
          <Helmet>
-            <title>B2B Data and Lead Generation Services | Data Marketics</title>
-            <meta name="description" content="Explore data services, lead generation, prospecting, demand generation, appointment setting and other solutions designed to help businesses generate qualified opportunities." />
-            <meta name="keywords" content="B2B data services, B2B lead generation services, B2B data provider, B2B database provider, B2B leads provider, B2B sales leads" />
-            <link rel="canonical" href="https://datamarketics.com/services" />
-            <meta property="og:type" content="website" />
-            <meta property="og:title" content="B2B Marketing Services | Demand Generation & Lead Generation" />
-            <meta property="og:description" content="Discover Data Marketics' services including demand generation, lead generation, intent data, data enrichment, appointment setting, and content syndication." />
-            <meta property="og:url" content="https://datamarketics.com/services" />
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="B2B Marketing Services | Demand Generation & Lead Generation" />
+            <meta name="twitter:title" content="B2B Marketing Services | Demand Generation and Lead Generation" />
             <meta name="twitter:description" content="Discover Data Marketics' services including demand generation, lead generation, intent data, data enrichment, appointment setting, and content syndication." />
             <script type="application/ld+json">{pageSchema('/services')}</script>
          </Helmet>
