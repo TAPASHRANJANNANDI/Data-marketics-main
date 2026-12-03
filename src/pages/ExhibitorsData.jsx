@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import spanImage6 from '../assets/img/icons/span-image6.png';
 import edit1 from '../assets/img/icons/editing6-icon1.svg';
@@ -27,17 +28,10 @@ const fadeUp = {
 const ExhibitorsData = () => {
     return (
         <>
+        <SEO page="exhibitorsData" />
         <Helmet>
-            <title>Exhibitor Data and Prospecting Solutions | Data Marketics</title>
-            <meta name="description" content="Discover potential customers with exhibitor data, company information and prospecting solutions designed to turn trade show audiences into sales opportunities." />
-            <meta name="keywords" content="exhibitor data, exhibitor lists, trade show leads, B2B prospecting data, B2B Company profile, targeted B2B leads" />
-            <link rel="canonical" href="https://datamarketics.com/exhibitors-data" />
-            <meta property="og:type" content="website" />
-            <meta property="og:title" content="Exhibitors Data Provider | Trade Show & Event Contact Database" />
-            <meta property="og:description" content="Access verified exhibitors data for trade shows and events to improve prospecting and sales outreach." />
-            <meta property="og:url" content="https://datamarketics.com/exhibitors-data" />
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="Exhibitors Data Provider | Trade Show & Event Contact Database" />
+            <meta name="twitter:title" content="Exhibitors Data Provider | Trade Show and Event Contact Database" />
             <meta name="twitter:description" content="Access verified exhibitors data for trade shows and events to improve prospecting and sales outreach." />
             <script type="application/ld+json">{pageSchema('/exhibitors-data')}</script>
         </Helmet>

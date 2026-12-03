@@ -4,6 +4,7 @@ import contactIcon1 from '../assets/img/icons/contact-page-icon1.png';
 import contactIcon2 from '../assets/img/icons/contact-page-icon2.png';
 import contactIcon3 from '../assets/img/icons/contact-page-icon3.png';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import { pageSchema } from '../data/schema';
 import { trackFormSubmission } from '../data/analytics';
 
@@ -97,15 +98,8 @@ const Contact = () => {
 
     return (
         <>
+            <SEO page="contact" />
             <Helmet>
-                <title>Contact Data Marketics | Data and Lead Generation Solutions</title>
-                <meta name="description" content="Get in touch with Data Marketics for business data, contact databases, targeted leads and lead generation solutions tailored to your sales and marketing goals." />
-                <meta name="keywords" content="B2B data provider, B2B data services, B2B database provider, B2B leads provider, B2B lead generation services" />
-                <link rel="canonical" href="https://datamarketics.com/contact" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Contact Data Marketics | Let's Grow Your Pipeline" />
-                <meta property="og:description" content="Contact Data Marketics for B2B data, lead generation, demand generation, and marketing solutions." />
-                <meta property="og:url" content="https://datamarketics.com/contact" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Contact Data Marketics | Let's Grow Your Pipeline" />
                 <meta name="twitter:description" content="Contact Data Marketics for B2B data, lead generation, demand generation, and marketing solutions." />

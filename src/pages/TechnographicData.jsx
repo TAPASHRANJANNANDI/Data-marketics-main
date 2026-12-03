@@ -4,6 +4,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+// Named PageSEO here because this file already imports the SEO data object as `SEO`.
+import PageSEO from '../seo/SEO';
 import { pageSchema } from '../data/schema';
 import { RelatedPosts } from '../components/RelatedLinks';
 
@@ -145,15 +147,8 @@ const TechnographicData = () => {
 
     return (
         <>
+            <PageSEO page="technographicData" />
             <Helmet>
-                <title>Technographic Data Solutions for B2B Sales | Data Marketics</title>
-                <meta name="description" content={SEO.description} />
-                <meta name="keywords" content={SEO.keywords} />
-                <link rel="canonical" href={SEO.url} />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content={SEO.title} />
-                <meta property="og:description" content={SEO.description} />
-                <meta property="og:url" content={SEO.url} />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={SEO.title} />
                 <meta name="twitter:description" content={SEO.description} />

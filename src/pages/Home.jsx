@@ -2,6 +2,7 @@ import { homeFaqs } from '../data/homeFaqs.js';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import { motion } from 'framer-motion';
 import TiltCard from '../components/TiltCard';
 import ThreeDHeroWidget from '../components/ThreeDHeroWidget';
@@ -166,18 +167,11 @@ const FaqItem = ({ faq, index }) => {
 const Home = () => {
     return (
         <>
+            <SEO page="home" />
             <Helmet>
-                <title>B2B Data Provider and Lead Generation Solutions | Data Marketics</title>
-                <meta name="description" content="Data Marketics provides reliable business data, contact databases, targeted leads and lead generation solutions to help businesses find and connect with the right prospects." />
-                <meta name="keywords" content="B2B data provider, B2B database provider, B2B data services, B2B contact database, targeted B2B leads, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Data Marketics | B2B Data Provider, Demand Generation & Lead Generation Services" />
-                <meta property="og:description" content="Accelerate business growth with verified B2B data, demand generation, lead generation, intent data, data enrichment, and content syndication services." />
-                <meta property="og:url" content="https://datamarketics.com/" />
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Data Marketics | B2B Data Provider, Demand Generation & Lead Generation Services" />
-                <meta name="twitter:description" content="Accelerate business growth with verified B2B data, demand generation, lead generation, intent data, data enrichment, and content syndication services." />
+                <meta name="twitter:title" content="B2B Data Provider and Lead Generation Services | Data Marketics" />
+                <meta name="twitter:description" content="Verified B2B contact data, lead generation, and demand generation services for global businesses." />
                 <script type="application/ld+json">{pageSchema('/', { faqs: homeFaqs })}</script>
             </Helmet>
 

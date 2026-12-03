@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
@@ -51,15 +52,8 @@ const IntentData = () => {
 
     return (
         <>
+            <SEO page="intentData" />
             <Helmet>
-                <title>Intent Data and Buyer Insights | Data Marketics</title>
-                <meta name="description" content="Identify businesses showing buying interest with intent data and buyer insights that help sales and marketing teams prioritize high-potential prospects." />
-                <meta name="keywords" content="B2B intent data, intent data services, buyer intent data, B2B prospecting data, targeted B2B leads" />
-                <link rel="canonical" href="https://datamarketics.com/intent-data" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Intent Data Solutions | Identify High-Intent B2B Buyers" />
-                <meta property="og:description" content="Find prospects actively researching your solutions using Data Marketics' intent data services." />
-                <meta property="og:url" content="https://datamarketics.com/intent-data" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Intent Data Solutions | Identify High-Intent B2B Buyers" />
                 <meta name="twitter:description" content="Find prospects actively researching your solutions using Data Marketics' intent data services." />

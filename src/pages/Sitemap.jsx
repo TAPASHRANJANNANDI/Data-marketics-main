@@ -22,6 +22,13 @@ const Sitemap = () => {
                 <meta name="description" content="Browse the Data Marketics website sitemap to find our services, industry solutions, resources, blog articles and other important website pages." />
                 <meta name="keywords" content="Data Marketics sitemap, HTML sitemap, website sitemap" />
                 <link rel="canonical" href="https://datamarketics.com/sitemap" />
+                <meta property="og:type" content="website" />
+                <meta property="og:title" content="HTML Sitemap | Data Marketics" />
+                <meta property="og:description" content="Browse the Data Marketics website sitemap to find our services, industry solutions, resources, blog articles and other important website pages." />
+                <meta property="og:url" content="https://datamarketics.com/sitemap" />
+                <meta name="twitter:card" content="summary_large_image" />
+                <meta name="twitter:title" content="HTML Sitemap | Data Marketics" />
+                <meta name="twitter:description" content="Browse the Data Marketics website sitemap to find our services, industry solutions, resources, blog articles and other important website pages." />
                 <script type="application/ld+json">{pageSchema('/sitemap')}</script>
             </Helmet>
             <div className="testimonial-page sp">

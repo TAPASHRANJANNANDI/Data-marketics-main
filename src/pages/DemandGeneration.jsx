@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
@@ -24,15 +25,8 @@ const fadeUp = {
 const DemandGeneration = () => {
     return (
         <>
+            <SEO page="demandGeneration" />
             <Helmet>
-                <title>Demand Generation Services | Data Marketics</title>
-                <meta name="description" content="Create awareness and generate qualified demand with targeted campaigns, prospecting data and demand generation strategies designed to support sustainable business growth." />
-                <meta name="keywords" content="demand generation, B2B demand generation, B2B lead generation services, targeted B2B leads, B2B prospecting data" />
-                <link rel="canonical" href="https://datamarketics.com/demand-generation" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content="Demand Generation Services | Generate Qualified B2B Pipeline" />
-                <meta property="og:description" content="Generate qualified leads and build a stronger sales pipeline with Data Marketics' demand generation solutions." />
-                <meta property="og:url" content="https://datamarketics.com/demand-generation" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Demand Generation Services | Generate Qualified B2B Pipeline" />
                 <meta name="twitter:description" content="Generate qualified leads and build a stronger sales pipeline with Data Marketics' demand generation solutions." />

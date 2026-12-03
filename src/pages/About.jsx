@@ -5,6 +5,7 @@ import AboutHeroDashboard from '../components/AboutHeroDashboard';
 import AboutSolutionsDashboard from '../components/AboutSolutionsDashboard';
 import AboutSpecialtiesDashboard from '../components/AboutSpecialtiesDashboard';
 import { Helmet } from 'react-helmet';
+import SEO from '../seo/SEO';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -117,17 +118,10 @@ const FaqItem = ({ faq }) => {
 const About = () => (
     <>
         {/* ── SEO HEAD ─────────────────────────────────────────── */}
+        <SEO page="about" />
         <Helmet>
-            <title>About Data Marketics | Business Data and Lead Generation</title>
-            <meta name="description" content="Learn about Data Marketics and how we help businesses access quality data, prospect information and lead generation solutions to build stronger sales pipelines." />
-            <meta name="keywords" content="B2B data provider, B2B database provider, B2B data services, B2B Company profile, lead generation company" />
-            <link rel="canonical" href="https://datamarketics.com/about-us" />
-            <meta property="og:type" content="website" />
-            <meta property="og:title" content="About Data Marketics | Trusted B2B Data & Demand Generation Company" />
-            <meta property="og:description" content="Learn how Data Marketics helps businesses achieve growth through verified B2B data, lead generation, demand generation, and intelligent marketing solutions." />
-            <meta property="og:url" content="https://datamarketics.com/about-us" />
             <meta name="twitter:card" content="summary_large_image" />
-            <meta name="twitter:title" content="About Data Marketics | Trusted B2B Data & Demand Generation Company" />
+            <meta name="twitter:title" content="About Data Marketics | Trusted B2B Data and Demand Generation Company" />
             <meta name="twitter:description" content="Learn how Data Marketics helps businesses achieve growth through verified B2B data, lead generation, demand generation, and intelligent marketing solutions." />
             <script type="application/ld+json">{pageSchema('/about-us', { faqs: aboutFaqs })}</script>
         </Helmet>
