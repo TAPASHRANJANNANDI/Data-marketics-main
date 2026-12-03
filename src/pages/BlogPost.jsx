@@ -14,10 +14,55 @@ function formatDate(iso) {
     } catch (_) { return iso; }
 }
 
+// ---- Inline formatting --------------------------------------------------
+// Block text may contain **bold** and [label](url). It is parsed into React
+// elements, never injected as HTML, so content cannot introduce markup.
+// Text without either marker is returned unchanged.
+
+const SITE_ORIGIN = 'https://datamarketics.com';
+
+function InlineLink({ url, label, tone }) {
+    const style = tone === 'light'
+        ? { color: '#ffffff', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }
+        : { color: '#0d7377', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' };
+
+    // A link to this site keeps its destination but navigates in-app.
+    if (url === SITE_ORIGIN || url.startsWith(`${SITE_ORIGIN}/`)) {
+        return <Link to={url.slice(SITE_ORIGIN.length) || '/'} style={style}>{label}</Link>;
+    }
+    if (url.startsWith('/')) {
+        return <Link to={url} style={style}>{label}</Link>;
+    }
+    if (/^https?:\/\//i.test(url)) {
+        return <a href={url} target="_blank" rel="noopener noreferrer" style={style}>{label}</a>;
+    }
+    return label; // Any other scheme is shown as plain text.
+}
+
+function rich(text, tone) {
+    if (typeof text !== 'string' || !/[*[]/.test(text)) return text;
+
+    const pattern = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
+    const parts = [];
+    let last = 0;
+    let match;
+
+    while ((match = pattern.exec(text))) {
+        if (match.index > last) parts.push(text.slice(last, match.index));
+        const key = parts.length;
+        parts.push(match[1] !== undefined
+            ? <strong key={key} style={{ fontWeight: 700, color: tone === 'light' ? '#ffffff' : '#0b2727' }}>{rich(match[1], tone)}</strong>
+            : <InlineLink key={key} url={match[3]} label={match[2]} tone={tone} />);
+        last = pattern.lastIndex;
+    }
+    if (last < text.length) parts.push(text.slice(last));
+    return parts;
+}
+
 // ---- Block renderers ----------------------------------------------------
 
 function Para({ text }) {
-    return <p style={{ fontSize: '17px', lineHeight: 1.8, color: '#2c4a4a', margin: '0 0 18px' }}>{text}</p>;
+    return <p style={{ fontSize: '17px', lineHeight: 1.8, color: '#2c4a4a', margin: '0 0 18px' }}>{rich(text)}</p>;
 }
 function H2({ text }) {
     return <h2 style={{
@@ -35,7 +80,7 @@ function UL({ items }) {
             {items.map((it, i) => (
                 <li key={i} style={{ position: 'relative', paddingLeft: '26px', margin: '8px 0', color: '#2c4a4a', fontSize: '16.5px', lineHeight: 1.7 }}>
                     <span aria-hidden="true" style={{ position: 'absolute', left: '4px', top: '11px', width: '8px', height: '8px', borderRadius: '50%', background: 'linear-gradient(135deg,#0d7377,#2dd4bf)' }} />
-                    {it}
+                    {rich(it)}
                 </li>
             ))}
         </ul>
@@ -52,7 +97,7 @@ function OL({ items }) {
                         background: 'linear-gradient(135deg,#0d7377,#14b8a6)', color: '#fff',
                         fontSize: '12.5px', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center',
                     }}>{i + 1}</span>
-                    {it}
+                    {rich(it)}
                 </li>
             ))}
         </ol>
@@ -80,7 +125,7 @@ function Table({ headers, rows }) {
                                 <td key={ci} style={{
                                     padding: '13px 18px', fontSize: '15px', color: '#0b2727',
                                     borderTop: '1px solid rgba(45,212,191,0.18)', lineHeight: 1.6,
-                                }}>{cell}</td>
+                                }}>{rich(cell)}</td>
                             ))}
                         </tr>
                     ))}
@@ -129,7 +174,7 @@ function Note({ text }) {
             borderRadius: '12px', padding: '14px 18px', margin: '18px 0 24px',
         }}>
             <Sparkles size={18} color="#a16207" style={{ marginTop: '3px', flexShrink: 0 }} />
-            <p style={{ margin: 0, color: '#713f12', fontSize: '15px', lineHeight: 1.7 }}>{text}</p>
+            <p style={{ margin: 0, color: '#713f12', fontSize: '15px', lineHeight: 1.7 }}>{rich(text)}</p>
         </div>
     );
 }
@@ -178,7 +223,7 @@ function CTA({ title, text }) {
             <div aria-hidden="true" style={{ position: 'absolute', top: '-80px', right: '-40px', width: '260px', height: '260px', background: 'radial-gradient(circle, rgba(94,234,212,0.30) 0%, rgba(94,234,212,0) 70%)', pointerEvents: 'none' }} />
             <div style={{ position: 'relative', zIndex: 1 }}>
                 <h3 className="dm-blog-cta-title" style={{ fontSize: 'clamp(22px, 3vw, 26px)', fontWeight: 800, margin: '0 0 12px', lineHeight: 1.25 }}>{title}</h3>
-                <p style={{ fontSize: '16px', color: '#ccfbf1', lineHeight: 1.7, margin: '0 0 22px' }}>{text}</p>
+                <p style={{ fontSize: '16px', color: '#ccfbf1', lineHeight: 1.7, margin: '0 0 22px' }}>{rich(text, 'light')}</p>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
                     <Link to="/contact" className="theme-btn2" style={{ background: '#ffffff', color: '#0d7377' }}>
                         Contact Sales
@@ -344,7 +389,7 @@ export default function BlogPost() {
                                             onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-3px)'; e.currentTarget.style.boxShadow = '0 16px 32px rgba(13,115,119,0.12)'; }}
                                             onMouseLeave={(e) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 8px 22px rgba(13,115,119,0.06)'; }}
                                         >
-                                            <div style={{ flex: '0 0 96px', aspectRatio: '1 / 1', borderRadius: '10px', overflow: 'hidden', background: 'linear-gradient(135deg,#042f2e,#0d7377)' }}>
+                                            <div style={{ flex: '0 0 128px', aspectRatio: '1200 / 630', alignSelf: 'flex-start', borderRadius: '10px', overflow: 'hidden', background: 'linear-gradient(135deg,#042f2e,#0d7377)' }}>
                                                 <img src={rp.heroImage} alt={rp.title} width="1200" height="630" loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                                             </div>
                                             <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
