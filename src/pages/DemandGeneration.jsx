@@ -7,6 +7,7 @@ import DancingChart from '../components/DancingChart';
 import strategyIcon from '../assets/img/icons/about-page-sec-icon1.png';
 import customIcon from '../assets/img/icons/about-page-sec-icon2.png';
 import analyticsIcon from '../assets/img/icons/about-page-sec-icon3.png';
+import meetingsIcon from '../assets/img/icons/book-meetings-icon.png';
 import { pageSchema } from '../data/schema';
 import { RelatedPosts } from '../components/RelatedLinks';
 
@@ -166,7 +167,7 @@ const DemandGeneration = () => {
                         </div>
                         <div className="col-lg-6">
                             <motion.div
-                                className="about-page-boxs aligned-boxs"
+                                className="about-page-boxs aligned-boxs icon-beside-boxs"
                                 initial="hidden"
                                 whileInView="visible"
                                 viewport={{ once: true, margin: '-20px' }}
@@ -200,6 +201,15 @@ const DemandGeneration = () => {
                                         <h3><Link to="/features">Performance Monitoring &amp; Adjustment</Link></h3>
                                         <div className="space10"></div>
                                         <p>We continuously monitor demand generation metrics and adjust tactics to ensure optimal pipeline growth and ROI.</p>
+                                    </div>
+                                </motion.div>
+                                <motion.div className="single-box" variants={fadeUp}>
+                                    <div className="icon"><img src={meetingsIcon} alt="Book Meetings" loading="lazy" /></div>
+                                    <div className="space20"></div>
+                                    <div className="headding2">
+                                        <h3><Link to="/appointment-setting">Book Meetings</Link></h3>
+                                        <div className="space10"></div>
+                                        <p>We connect businesses with qualified prospects and book meetings with key decision-makers through targeted outreach, helping build a strong sales pipeline.</p>
                                     </div>
                                 </motion.div>
                             </motion.div>
