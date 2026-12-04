@@ -313,6 +313,19 @@ html {
     .about-page-boxs.aligned-boxs .single-box:first-child {
         margin-top: 0 !important;
     }
+
+    /* Demand Generation (4 cards): icon beside the text on desktop so the
+       stack stays close to the photo's height. Tablet/mobile unchanged. */
+    .about-page-boxs.icon-beside-boxs .single-box {
+        display: grid;
+        grid-template-columns: 64px 1fr;
+        column-gap: 20px;
+        align-items: start;
+    }
+
+    .about-page-boxs.icon-beside-boxs .single-box > .space20 {
+        display: none;
+    }
 }
 
 /* Dynamic Inline-Style Fallbacks for Mobile Responsiveness */
