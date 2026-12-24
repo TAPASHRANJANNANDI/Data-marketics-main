@@ -204,10 +204,10 @@ const DemandGeneration = () => {
                                     </div>
                                 </motion.div>
                                 <motion.div className="single-box" variants={fadeUp}>
-                                    <div className="icon"><img src={meetingsIcon} alt="Book Meetings" loading="lazy" /></div>
+                                    <div className="icon"><img src={meetingsIcon} alt="Appointment Setting" loading="lazy" /></div>
                                     <div className="space20"></div>
                                     <div className="headding2">
-                                        <h3><Link to="/appointment-setting">Book Meetings</Link></h3>
+                                        <h3><Link to="/appointment-setting">Appointment Setting</Link></h3>
                                         <div className="space10"></div>
                                         <p>We connect businesses with qualified prospects and book meetings with key decision-makers through targeted outreach, helping build a strong sales pipeline.</p>
                                     </div>
