@@ -4,6 +4,8 @@
 // them, including before JavaScript runs. Pages reference them here by @id and
 // add their own WebPage / BreadcrumbList / Service / FAQPage nodes.
 
+import { publicPath } from '../seo/urls.js';
+
 export const SITE_URL = 'https://datamarketics.com';
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -18,9 +20,9 @@ const PAGES = {
     '/features': { name: 'Features' },
     '/services': { name: 'Services', type: 'CollectionPage' },
     '/contact': { name: 'Contact Us', type: 'ContactPage' },
-    '/demand-generation': { name: 'Demand Generation', parent: '/services', service: true },
-    '/b2b-lead-generation': { name: 'B2B Lead Generation', parent: '/services', service: true },
-    '/data-enrichment': { name: 'Data Enrichment Services', parent: '/services', service: true },
+    '/b2b-demand-generation': { name: 'Demand Generation', parent: '/services', service: true },
+    '/lead-generation-services': { name: 'B2B Lead Generation', parent: '/services', service: true },
+    '/best-data-enrichment-services-and-agencies': { name: 'Data Enrichment Services', parent: '/services', service: true },
     '/intent-data': { name: 'Intent Data Solutions', parent: '/services', service: true },
     '/appointment-setting': { name: 'Appointment Setting', parent: '/services', service: true },
     '/exhibitors-data': { name: 'Exhibitors Data', parent: '/services', service: true },
@@ -35,7 +37,7 @@ const PAGES = {
     '/privacy-policy': { name: 'Privacy Policy' },
 };
 
-const absolute = path => (path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`);
+export const absolute = path => `${SITE_URL}${publicPath(path)}`;
 // Sitemap metadata for the static routes, keyed by the same paths as PAGES.
 // `source` is the page component, used by scripts/generate-sitemap.mjs to
 // read a real <lastmod> from git instead of stamping every URL with one
@@ -50,9 +52,9 @@ const SITEMAP_META = {
     '/services': { source: 'src/pages/Services.jsx', changefreq: 'weekly', priority: '0.9' },
     '/contact': { source: 'src/pages/Contact.jsx', changefreq: 'monthly', priority: '0.7' },
 
-    '/demand-generation': { source: 'src/pages/DemandGeneration.jsx', changefreq: 'weekly', priority: '0.9' },
-    '/b2b-lead-generation': { source: 'src/pages/B2BLeadGeneration.jsx', changefreq: 'weekly', priority: '0.9' },
-    '/data-enrichment': { source: 'src/pages/DataEnrichment.jsx', changefreq: 'monthly', priority: '0.8' },
+    '/b2b-demand-generation': { source: 'src/pages/DemandGeneration.jsx', changefreq: 'weekly', priority: '0.9' },
+    '/lead-generation-services': { source: 'src/pages/B2BLeadGeneration.jsx', changefreq: 'weekly', priority: '0.9' },
+    '/best-data-enrichment-services-and-agencies': { source: 'src/pages/DataEnrichment.jsx', changefreq: 'monthly', priority: '0.8' },
     '/intent-data': { source: 'src/pages/IntentData.jsx', changefreq: 'monthly', priority: '0.8' },
     '/appointment-setting': { source: 'src/pages/AppointmentSetting.jsx', changefreq: 'monthly', priority: '0.8' },
     '/exhibitors-data': { source: 'src/pages/ExhibitorsData.jsx', changefreq: 'monthly', priority: '0.8' },

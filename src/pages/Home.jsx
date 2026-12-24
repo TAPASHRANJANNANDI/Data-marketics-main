@@ -228,7 +228,7 @@ const Home = () => {
                                     style={{ fontSize: '18px', lineHeight: '1.8', color: INK_SOFT, marginTop: '20px' }}
                                 >
                                     Connect with decision-makers, generate qualified leads, and drive revenue growth. Data Marketics delivers high-quality{' '}
-                                    <b><Link to="/services" style={{ color: '#0d7377', textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>B2B lead generation solutions</Link></b> — from intent data and content syndication to appointment setting and data enrichment.
+                                    <b><Link to="/services/" style={{ color: '#0d7377', textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>B2B lead generation solutions</Link></b> — from intent data and content syndication to appointment setting and data enrichment.
                                 </motion.p>
                                 <div className="space30"></div>
                                 <motion.div 
@@ -238,7 +238,7 @@ const Home = () => {
                                     <Link to="/contact" className="theme-btn2 d-flex align-items-center gap-2">
                                         Request a Free Consultation <ArrowRight size={18} />
                                     </Link>
-                                    <Link to="/services" className="theme-btn3">Our Services</Link>
+                                    <Link to="/services/" className="theme-btn3">Our Services</Link>
                                 </motion.div>
                             </motion.div>
                         </div>
@@ -530,7 +530,7 @@ const Home = () => {
                                         <h3 style={{ margin: '0 0 14px 0', fontSize: '20px', color: INK, fontWeight: 700, lineHeight: 1.35 }}>{service.title}</h3>
                                         <p style={{ margin: 0, fontSize: '14.5px', color: INK_SOFT, lineHeight: 1.7, flexGrow: 1 }}>{service.desc}</p>
                                         <div style={{ marginTop: '20px' }}>
-                                            <Link to="/services" style={{ 
+                                            <Link to="/services/" style={{ 
                                                 display: 'inline-flex', alignItems: 'center', gap: '6px',
                                                 color: '#0d7377', fontWeight: 700, fontSize: '14px',
                                                 textDecoration: 'none', transition: 'gap 0.25s ease'

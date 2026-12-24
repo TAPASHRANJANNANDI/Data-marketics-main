@@ -57,7 +57,7 @@ const B2BLeadGeneration = () => {
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="B2B Lead Generation Services | Verified Sales Leads" />
                 <meta name="twitter:description" content="Reach verified decision-makers with targeted B2B lead generation services designed to improve sales conversions." />
-                <script type="application/ld+json">{pageSchema('/b2b-lead-generation', { faqs })}</script>
+                <script type="application/ld+json">{pageSchema('/lead-generation-services', { faqs })}</script>
             </Helmet>
 
             {/* Hero */}
@@ -335,7 +335,7 @@ const B2BLeadGeneration = () => {
 
             {/* Posts that cover this service, so the blog and the
                 service pages link to each other in both directions. */}
-            <RelatedPosts service="/b2b-lead-generation" />
+            <RelatedPosts service="/lead-generation-services" />
         </>
     );
 };

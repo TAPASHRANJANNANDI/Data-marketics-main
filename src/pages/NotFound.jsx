@@ -8,9 +8,9 @@ import { Compass, ArrowRight, Mail, Phone } from 'lucide-react';
 // a soft 404 and which wastes crawl budget. This page is pre-rendered to
 // dist/404.html and served by the web server with a real 404 status.
 const SERVICE_LINKS = [
-    { to: '/b2b-lead-generation', label: 'B2B Lead Generation' },
-    { to: '/demand-generation', label: 'Demand Generation' },
-    { to: '/data-enrichment', label: 'Data Enrichment' },
+    { to: '/lead-generation-services/', label: 'B2B Lead Generation' },
+    { to: '/b2b-demand-generation', label: 'Demand Generation' },
+    { to: '/best-data-enrichment-services-and-agencies/', label: 'Data Enrichment' },
     { to: '/intent-data', label: 'Intent Data' },
     { to: '/technographic-data', label: 'Technographic Data' },
     { to: '/appointment-setting', label: 'Appointment Setting' },
@@ -142,7 +142,7 @@ export default function NotFound() {
                         <Link to="/" className="theme-btn2 d-inline-flex align-items-center gap-2">
                             Back to Home <ArrowRight size={16} />
                         </Link>
-                        <Link to="/services" className="theme-btn3" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                        <Link to="/services/" className="theme-btn3" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
                             Our Services
                         </Link>
                         <Link to="/contact" className="theme-btn3" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>

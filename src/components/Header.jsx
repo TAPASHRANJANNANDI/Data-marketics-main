@@ -6,7 +6,7 @@ import SocialLinks from './SocialLinks';
 const servicesMenu = [
     {
         label: 'Data Enrichment Services',
-        to: '/data-enrichment',
+        to: '/best-data-enrichment-services-and-agencies/',
         icon: '🗃️',
         desc: 'Enhance CRM & marketing databases with accurate, updated data',
     },
@@ -24,13 +24,13 @@ const servicesMenu = [
     },
     {
         label: 'B2B Lead Generation',
-        to: '/b2b-lead-generation',
+        to: '/lead-generation-services/',
         icon: '🚀',
         desc: 'Generate qualified business leads at scale',
     },
     {
         label: 'Demand Generation',
-        to: '/demand-generation',
+        to: '/b2b-demand-generation',
         icon: '📈',
         desc: 'Generate qualified leads, book meetings and build a strong sales pipeline',
     },
@@ -224,7 +224,7 @@ const Header = () => {
                                         onMouseLeave={closeServices}
                                     >
                                         <NavLink
-                                            to="/services"
+                                            to="/services/"
                                             className={({ isActive }) => isActive ? 'active' : ''}
                                             onClick={closeServices}
                                             aria-haspopup="true"
@@ -346,7 +346,7 @@ const Header = () => {
                                 </span>
                             </button>
                             <ul className={`dm-mobile-sub ${isMobileServicesOpen ? 'dm-mobile-sub-open' : ''}`}>
-                                                <li><NavLink to="/services" onClick={toggleMobile}>All Services</NavLink></li>
+                                                <li><NavLink to="/services/" onClick={toggleMobile}>All Services</NavLink></li>
                                 {servicesMenu.map(item => (
                                     <li key={item.label}>
                                         <NavLink to={item.to} onClick={toggleMobile}>

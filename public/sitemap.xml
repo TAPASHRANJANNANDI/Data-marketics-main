@@ -23,8 +23,8 @@
   </url>
 
   <url>
-    <loc>https://datamarketics.com/services</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://datamarketics.com/services/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -37,22 +37,22 @@
   </url>
 
   <url>
-    <loc>https://datamarketics.com/demand-generation</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://datamarketics.com/b2b-demand-generation</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://datamarketics.com/b2b-lead-generation</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://datamarketics.com/lead-generation-services/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://datamarketics.com/data-enrichment</loc>
-    <lastmod>2026-11-03</lastmod>
+    <loc>https://datamarketics.com/best-data-enrichment-services-and-agencies/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -45,17 +45,20 @@ function App() {
                     <Route path="/about" element={<Navigate to="/about-us" replace />} />
                     <Route path="/features" element={<Features />} />
                     <Route path="/services" element={<Services />} />
-                    <Route path="/demand-generation" element={<DemandGeneration />} />
+                    <Route path="/b2b-demand-generation" element={<DemandGeneration />} />
+                    <Route path="/demand-generation" element={<Navigate to="/b2b-demand-generation" replace />} />
                     <Route path="/exhibitors-data" element={<ExhibitorsData />} />
                     <Route path="/contact" element={<Contact />} />
                     <Route path="/thank-you" element={<ThankYou />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicy />} />
                     <Route path="/sitemap" element={<Sitemap />} />
                     {/* Service sub-pages */}
-                    <Route path="/data-enrichment" element={<DataEnrichment />} />
+                    <Route path="/best-data-enrichment-services-and-agencies" element={<DataEnrichment />} />
+                    <Route path="/data-enrichment" element={<Navigate to="/best-data-enrichment-services-and-agencies/" replace />} />
                     <Route path="/appointment-setting" element={<AppointmentSetting />} />
                     <Route path="/intent-data" element={<IntentData />} />
-                    <Route path="/b2b-lead-generation" element={<B2BLeadGeneration />} />
+                    <Route path="/lead-generation-services" element={<B2BLeadGeneration />} />
+                    <Route path="/b2b-lead-generation" element={<Navigate to="/lead-generation-services/" replace />} />
 
                     {/* Blog */}
                     <Route path="/blog" element={<Blog />} />

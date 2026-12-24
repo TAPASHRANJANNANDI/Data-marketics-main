@@ -15,7 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import blogs from '../src/data/blogs.js';
-import { SITE_URL, SITEMAP_PAGES } from '../src/data/schema.js';
+import { SITE_URL, SITEMAP_PAGES, absolute } from '../src/data/schema.js';
 
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const OUTPUT = path.join(ROOT, 'public', 'sitemap.xml');
@@ -87,7 +87,7 @@ const main = () => {
     // the layout/footer so a navigation change refreshes every page.
     for (const page of SITEMAP_PAGES) {
         entries.push({
-            loc: page.path === '/' ? `${SITE_URL}/` : `${SITE_URL}${page.path}`,
+            loc: absolute(page.path),
             lastmod: lastModified([page.source, 'src/components/Layout.jsx']),
             changefreq: page.changefreq,
             priority: page.priority,

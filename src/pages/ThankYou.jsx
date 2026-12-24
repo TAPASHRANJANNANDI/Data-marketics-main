@@ -182,7 +182,7 @@ export default function ThankYou() {
                             Back to Home <ArrowRight size={16} />
                         </Link>
                         <Link
-                            to="/services"
+                            to="/services/"
                             className="theme-btn3"
                             style={{
                                 display: 'inline-flex',

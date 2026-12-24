@@ -1,12 +1,10 @@
 import { Helmet } from "react-helmet";
 import { SITE_URL, seoData } from "./seoData";
+import { publicPath } from "./urls";
 
 const DEFAULT_ROBOTS = "index, follow";
 
-const buildCanonical = (path) => {
-  if (path === "/") return `${SITE_URL}/`;
-  return `${SITE_URL}${path.replace(/\/+$/, "")}`;
-};
+const buildCanonical = (path) => `${SITE_URL}${publicPath(path)}`;
 
 export default function SEO({ page }) {
   const { title, description, keywords, path, type, robots, ogTitle, ogDescription } = seoData[page];
