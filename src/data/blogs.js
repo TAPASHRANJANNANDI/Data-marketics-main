@@ -21,7 +21,7 @@ const blogs = [
         heroImageAlt: 'Demand generation journey from awareness and interest to qualified leads and sales meetings',
         primaryKeyword: 'Demand Generation',
         secondaryKeywords: ['B2B Demand Generation', 'Demand Generation Strategies', 'Demand Generation Marketing', 'B2B Demand Generation Services', 'Demand Generation Campaigns', 'Lead Generation vs Demand Generation', 'Buyer Intent Data', 'Content Syndication', 'Appointment Setting Services', 'B2B Sales Meetings'],
-        relatedServices: ['/demand-generation', '/appointment-setting'],
+        relatedServices: ['/b2b-demand-generation', '/appointment-setting'],
         content: [
             { type: 'p', text: "Are you struggling to fill your sales pipeline with potential buyers who are genuinely interested in your products or services? Many B2B businesses face this challenge. Generating contact details is not enough. Businesses need to reach the right audience, build trust, understand buyer interests, and create meaningful conversations that can lead to business opportunities." },
             { type: 'p', text: "This is where **demand generation** becomes important." },
@@ -243,7 +243,7 @@ const blogs = [
         heroImageAlt: 'Business database with verification checks, illustrating how to choose the right B2B data provider',
         primaryKeyword: 'B2B data provider',
         secondaryKeywords: ['B2B data providers', 'B2B contact data', 'business email lists', 'B2B company database', 'verified business data', 'B2B prospecting data'],
-        relatedServices: ['/b2b-lead-generation', '/data-enrichment'],
+        relatedServices: ['/lead-generation-services', '/best-data-enrichment-services-and-agencies'],
         content: [
             { type: 'p', text: "Finding the right customers is one of the biggest challenges for businesses looking to grow. Sales and marketing teams need accurate company information, relevant business contacts, and reliable data to identify potential buyers and build meaningful relationships." },
             { type: 'p', text: "This is where a **B2B data provider** becomes valuable." },
@@ -336,7 +336,7 @@ const blogs = [
             { type: 'ul', items: ["B2B contact data", "Business email data", "Company and prospect information", "Intent data solutions", "Technographic data", "Demand generation", "Data enrichment", "Appointment setting", "Content syndication"] },
             { type: 'p', text: "By combining relevant business data with targeted marketing solutions, Datamarketics aims to help organizations improve prospect research and build stronger sales pipelines." },
             { type: 'p', text: "If your business is looking for business data or lead generation solutions, explore [Datamarketics](https://datamarketics.com/) to learn more." },
-            { type: 'p', text: "You can also explore our [B2B Lead Generation Services](https://datamarketics.com/b2b-lead-generation) and [Data Enrichment Solutions](https://datamarketics.com/data-enrichment)." },
+            { type: 'p', text: "You can also explore our [B2B Lead Generation Services](https://datamarketics.com/lead-generation-services/) and [Data Enrichment Solutions](https://datamarketics.com/best-data-enrichment-services-and-agencies/)." },
 
             { type: 'h2', text: "Final Thoughts" },
             { type: 'p', text: "Choosing the right B2B data provider can make a meaningful difference in how businesses approach prospecting, audience targeting, and lead generation." },
@@ -362,7 +362,7 @@ const blogs = [
         heroImageAlt: 'Business email envelopes with a United States location pin, illustrating email list providers in USA',
         primaryKeyword: 'Email list providers in USA',
         secondaryKeywords: ['B2B email list providers', 'Business email lists USA', 'B2B contact database USA', 'Verified business email lists', 'B2B data providers USA', 'Decision-maker email lists', 'Targeted B2B email lists'],
-        relatedServices: ['/b2b-lead-generation', '/data-enrichment'],
+        relatedServices: ['/lead-generation-services', '/best-data-enrichment-services-and-agencies'],
         content: [
             { type: 'p', text: "Finding the right business contacts is an important part of successful B2B marketing and sales. Whether you are running an email marketing campaign, building a sales pipeline, or reaching decision-makers in a specific industry, having relevant business email data can make your prospecting efforts more focused." },
             { type: 'p', text: "Many companies search for **email list providers in USA** to find business contacts that match their target audience. However, choosing a provider involves more than comparing database sizes or the number of email addresses available." },
@@ -466,7 +466,7 @@ const blogs = [
             { type: 'ul', items: ["B2B contact data", "Business email data", "Company and prospect information", "Buyer intent data", "Technographic data", "Demand generation", "Data enrichment", "Appointment setting", "Content syndication"] },
             { type: 'p', text: "Businesses looking for targeted prospecting and marketing support can explore the available solutions and discuss their specific requirements with Datamarketics." },
             { type: 'p', text: "Visit [Datamarketics](https://datamarketics.com/) to learn more." },
-            { type: 'p', text: "You can also explore our [B2B Lead Generation Services](https://datamarketics.com/b2b-lead-generation) and [Data Enrichment Solutions](https://datamarketics.com/data-enrichment)." },
+            { type: 'p', text: "You can also explore our [B2B Lead Generation Services](https://datamarketics.com/lead-generation-services/) and [Data Enrichment Solutions](https://datamarketics.com/best-data-enrichment-services-and-agencies/)." },
 
             { type: 'h2', text: "Final Thoughts" },
             { type: 'p', text: "Choosing among email list providers in USA requires careful evaluation of data accuracy, industry relevance, geographic coverage, contact information, and privacy practices." },
@@ -493,7 +493,7 @@ const blogs = [
         secondaryKeywords: ['B2B Database Provider', 'B2B Contact Database', 'Data Accuracy', 'B2B Prospecting Data', 'Data Compliance'],
         // Service pages this post is about. Read forwards by RelatedServices
         // on the post, and backwards by RelatedPosts on each service page.
-        relatedServices: ['/data-enrichment', '/technographic-data'],
+        relatedServices: ['/best-data-enrichment-services-and-agencies', '/technographic-data'],
         content: [
             { type: 'p', text: "In today's competitive business environment, reaching the right audience is one of the biggest challenges for B2B companies. Sales and marketing teams need accurate business information to identify potential customers, connect with decision-makers, and build meaningful business relationships." },
             { type: 'p', text: 'This is where a reliable B2B data provider becomes valuable.' },
@@ -634,7 +634,7 @@ const blogs = [
         secondaryKeywords: ['Demand Generation', 'Lead Generation', 'B2B Marketing Strategy', 'Sales Pipeline', 'Customer Acquisition'],
         // Service pages this post is about. Read forwards by RelatedServices
         // on the post, and backwards by RelatedPosts on each service page.
-        relatedServices: ['/b2b-lead-generation', '/demand-generation'],
+        relatedServices: ['/lead-generation-services', '/b2b-demand-generation'],
         content: [
             { type: 'p', text: "Many businesses use the terms lead generation and demand generation interchangeably, but they serve different purposes within a B2B marketing strategy. While both aim to drive business growth, they focus on different stages of the buyer's journey." },
             { type: 'p', text: "Demand generation creates awareness and interest in your brand, while lead generation captures and converts that interest into qualified business opportunities." },
@@ -731,7 +731,7 @@ const blogs = [
         secondaryKeywords: ['B2B Lead Generation', 'Qualified B2B Leads', 'Lead Qualification', 'B2B Sales Pipeline', 'Lead Generation Strategies'],
         // Service pages this post is about. Read forwards by RelatedServices
         // on the post, and backwards by RelatedPosts on each service page.
-        relatedServices: ['/b2b-lead-generation', '/intent-data'],
+        relatedServices: ['/lead-generation-services', '/intent-data'],
         content: [
             { type: 'p', text: 'Generating leads is easy. Generating high-quality B2B leads that convert into paying customers is the real challenge.' },
             { type: 'p', text: 'Many businesses invest heavily in marketing campaigns only to discover that their leads are unqualified, outdated, or not ready to buy. This results in wasted budgets, lower conversion rates, and longer sales cycles.' },
@@ -850,7 +850,7 @@ const blogs = [
         secondaryKeywords: ['Inbound Lead Generation', 'Outbound Lead Generation', 'B2B Marketing Strategy', 'Sales Pipeline', 'Lead Generation Techniques'],
         // Service pages this post is about. Read forwards by RelatedServices
         // on the post, and backwards by RelatedPosts on each service page.
-        relatedServices: ['/demand-generation', '/exhibitors-data'],
+        relatedServices: ['/b2b-demand-generation', '/exhibitors-data'],
         content: [
             { type: 'p', text: 'Generating high-quality leads is one of the biggest challenges for B2B businesses. Companies often choose between inbound and outbound lead generation, but the most successful organizations understand that both strategies have unique advantages.' },
             { type: 'p', text: 'Inbound lead generation attracts prospects who are actively searching for solutions, while outbound lead generation proactively reaches potential customers before they start looking. Knowing when and how to use each approach can significantly improve your marketing performance and sales pipeline.' },
@@ -1079,7 +1079,7 @@ const blogs = [
         secondaryKeywords: ['B2B Lead Generation', 'Lead Generation Guide', 'MQL', 'SQL', 'Sales Pipeline', 'Verified B2B Data'],
         // Service pages this post is about. Read forwards by RelatedServices
         // on the post, and backwards by RelatedPosts on each service page.
-        relatedServices: ['/b2b-lead-generation', '/appointment-setting'],
+        relatedServices: ['/lead-generation-services', '/appointment-setting'],
         content: [
             { type: 'h2', text: 'What Is B2B Lead Generation?' },
             { type: 'p', text: 'B2B (Business-to-Business) lead generation is the process of identifying, attracting, and engaging potential business customers who are likely to purchase your products or services. Unlike B2C marketing, where businesses sell directly to consumers, B2B lead generation focuses on connecting with decision-makers such as CEOs, Marketing Directors, Sales Managers, IT Managers, Procurement Heads, and other professionals within organizations.' },

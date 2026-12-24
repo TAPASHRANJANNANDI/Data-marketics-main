@@ -164,7 +164,7 @@ const About = () => (
                                 helping organizations connect with the right audience, generate qualified leads, and
                                 accelerate business growth. We specialize in providing high-quality business intelligence,
                                 verified contact data, and strategic{' '}
-                                <b><Link to="/services" style={{ color: '#0d7377', textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>marketing solutions</Link></b>{' '}
+                                <b><Link to="/services/" style={{ color: '#0d7377', textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>marketing solutions</Link></b>{' '}
                                 that enable sales and marketing teams to make informed decisions and achieve measurable results.
                             </motion.p>
 
@@ -180,7 +180,7 @@ const About = () => (
                                 <Link to="/contact" className="theme-btn2 d-flex align-items-center gap-2">
                                     Get In Touch <ArrowRight size={18} />
                                 </Link>
-                                <Link to="/services" className="theme-btn3">Our Services</Link>
+                                <Link to="/services/" className="theme-btn3">Our Services</Link>
                             </motion.div>
                         </motion.div>
                     </div>
@@ -224,7 +224,7 @@ const About = () => (
                                 business objectives and market requirements. With a strong focus on data quality, customer
                                 success, and innovation, we help businesses across multiple industries achieve their sales
                                 and marketing goals through reliable business intelligence and targeted{' '}
-                                <Link to="/demand-generation" style={{ color: '#0d7377', fontWeight: 600, textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>demand generation</Link>{' '}
+                                <Link to="/b2b-demand-generation" style={{ color: '#0d7377', fontWeight: 600, textDecoration: 'none', borderBottom: '1px dashed #0d7377' }}>demand generation</Link>{' '}
                                 strategies.
                             </motion.p>
                             <div className="space20"></div>
@@ -363,42 +363,42 @@ const About = () => (
                             icon: <Megaphone size={26} color="#fff" />,
                             title: 'Demand Generation',
                             desc: 'Our demand generation services help businesses create awareness, build engagement, and generate interest among potential buyers through targeted campaigns and strategic outreach.',
-                            link: '/demand-generation',
+                            link: '/b2b-demand-generation',
                             linkLabel: 'Demand Generation Services',
                         },
                         {
                             icon: <Target size={26} color="#fff" />,
                             title: 'B2B Lead Generation',
                             desc: 'We help businesses identify and connect with decision-makers who are actively seeking products and services, delivering qualified opportunities that contribute to pipeline growth.',
-                            link: '/services',
+                            link: '/services/',
                             linkLabel: 'B2B Lead Generation',
                         },
                         {
                             icon: <Search size={26} color="#fff" />,
                             title: 'Intent Data Solutions',
                             desc: 'Our intent data services provide valuable insights into buyer behavior, helping sales and marketing teams identify prospects actively researching relevant solutions.',
-                            link: '/services',
+                            link: '/services/',
                             linkLabel: 'Intent Data Solutions',
                         },
                         {
                             icon: <FileText size={26} color="#fff" />,
                             title: 'Content Syndication',
                             desc: 'We help organizations expand their content reach, improve brand visibility, and generate high-quality leads through targeted content syndication programs.',
-                            link: '/services',
+                            link: '/services/',
                             linkLabel: 'Content Syndication',
                         },
                         {
                             icon: <Calendar size={26} color="#fff" />,
                             title: 'Appointment Setting',
                             desc: 'Our appointment setting services connect businesses with key decision-makers, helping sales teams focus on meaningful conversations and opportunities.',
-                            link: '/services',
+                            link: '/services/',
                             linkLabel: 'Appointment Setting',
                         },
                         {
                             icon: <Database size={26} color="#fff" />,
                             title: 'Data Enrichment',
                             desc: 'We enhance existing databases with accurate and updated information, improving targeting accuracy and campaign effectiveness.',
-                            link: '/services',
+                            link: '/services/',
                             linkLabel: 'Data Enrichment',
                         },
                     ].map((service, i) => (
@@ -777,7 +777,7 @@ const About = () => (
                             style={{ fontSize: '18px', marginBottom: '36px', lineHeight: 1.8, color: '#ccfbf1', opacity: 0.9 }}
                         >
                             Partner with Data Marketics and discover how accurate business data, strategic{' '}
-                            <Link to="/demand-generation" style={{ color: '#5eead4', textDecoration: 'none', fontWeight: 600, borderBottom: '1px dashed #5eead4' }}>demand generation</Link>,
+                            <Link to="/b2b-demand-generation" style={{ color: '#5eead4', textDecoration: 'none', fontWeight: 600, borderBottom: '1px dashed #5eead4' }}>demand generation</Link>,
                             and targeted marketing solutions can help your organization achieve measurable results.
                             Contact our team today to learn more about our services and start building a stronger sales pipeline.
                         </motion.p>
@@ -789,7 +789,7 @@ const About = () => (
                             <Link to="/contact" className="theme-btn2 d-flex align-items-center gap-2">
                                 Contact Us Today <ArrowRight size={18} />
                             </Link>
-                            <Link to="/services" className="theme-btn3" style={{
+                            <Link to="/services/" className="theme-btn3" style={{
                                 background: 'rgba(255,255,255,0.08)', color: '#ffffff',
                                 border: '1px solid rgba(255,255,255,0.2)', backgroundImage: 'none',
                             }}>

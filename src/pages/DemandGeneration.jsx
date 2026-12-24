@@ -31,7 +31,7 @@ const DemandGeneration = () => {
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Demand Generation Services | Generate Qualified B2B Pipeline" />
                 <meta name="twitter:description" content="Generate qualified leads and build a stronger sales pipeline with Data Marketics' demand generation solutions." />
-                <script type="application/ld+json">{pageSchema('/demand-generation')}</script>
+                <script type="application/ld+json">{pageSchema('/b2b-demand-generation')}</script>
             </Helmet>
 
             {/* Hero */}
@@ -137,7 +137,7 @@ const DemandGeneration = () => {
                             >
                                 <h2>Effective Demand Generation Strategies by Data Marketics</h2>
                                 <div className="space16"></div>
-                                <p>Data Marketics uses data-driven demand generation strategies to maximize lead quality and engagement. Our approach targets ideal prospects and nurtures relationships for long-term business growth. Explore our <Link to="/">data-driven marketing solutions</Link> and comprehensive <Link to="/services">marketing services</Link> to discover our <Link to="/features">core features</Link>, or <Link to="/contact">contact us</Link> to accelerate your pipeline.</p>
+                                <p>Data Marketics uses data-driven demand generation strategies to maximize lead quality and engagement. Our approach targets ideal prospects and nurtures relationships for long-term business growth. Explore our <Link to="/">data-driven marketing solutions</Link> and comprehensive <Link to="/services/">marketing services</Link> to discover our <Link to="/features">core features</Link>, or <Link to="/contact">contact us</Link> to accelerate your pipeline.</p>
                             </motion.div>
                         </div>
                     </div>
@@ -220,7 +220,7 @@ const DemandGeneration = () => {
 
             {/* Posts that cover this service, so the blog and the
                 service pages link to each other in both directions. */}
-            <RelatedPosts service="/demand-generation" />
+            <RelatedPosts service="/b2b-demand-generation" />
         </>
     );
 };

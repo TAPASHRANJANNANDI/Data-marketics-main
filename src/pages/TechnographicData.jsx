@@ -306,7 +306,7 @@ const TechnographicData = () => {
                             ))}
                             <div className="space20"></div>
                             <p style={{ ...bodyText, textAlign: 'center', marginBottom: 0 }}>
-                                For more support with prospect acquisition, explore our <Link to="/b2b-lead-generation" style={inlineLink}>B2B Lead Generation Services</Link>.
+                                For more support with prospect acquisition, explore our <Link to="/lead-generation-services/" style={inlineLink}>B2B Lead Generation Services</Link>.
                             </p>
                         </div>
                     </div>
@@ -383,7 +383,7 @@ const TechnographicData = () => {
                             </div>
                             <div className="space30"></div>
                             <p style={{ ...bodyText, textAlign: 'center', marginBottom: 0 }}>
-                                Combining these data types can support account selection and qualification. Explore our <Link to="/intent-data" style={inlineLink}>Intent Data Solutions</Link> and <Link to="/data-enrichment" style={inlineLink}>Data Enrichment Services</Link> for related prospecting capabilities.
+                                Combining these data types can support account selection and qualification. Explore our <Link to="/intent-data" style={inlineLink}>Intent Data Solutions</Link> and <Link to="/best-data-enrichment-services-and-agencies/" style={inlineLink}>Data Enrichment Services</Link> for related prospecting capabilities.
                             </p>
                         </div>
                     </div>

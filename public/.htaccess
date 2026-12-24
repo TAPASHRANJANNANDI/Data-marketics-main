@@ -45,24 +45,34 @@ RewriteRule ^about$                          /about-us             [L,R=301]
 RewriteRule ^about\.html$                    /about-us             [L,R=301]
 RewriteRule ^about-us\.html$                 /about-us             [L,R=301]
 RewriteRule ^contact\.html$                  /contact              [L,R=301]
-RewriteRule ^(?:our-)?services\.html$        /services             [L,R=301]
+RewriteRule ^(?:our-)?services\.html$        /services/            [L,R=301]
 RewriteRule ^features\.html$                 /features             [L,R=301]
 RewriteRule ^privacy-policy\.html$           /privacy-policy       [L,R=301]
 RewriteRule ^sitemap\.html$                  /sitemap              [L,R=301]
-RewriteRule ^demand-generation\.html$        /demand-generation    [L,R=301]
-RewriteRule ^b2b-lead-generation\.html$      /b2b-lead-generation  [L,R=301]
-RewriteRule ^data-enrichment\.html$          /data-enrichment      [L,R=301]
+RewriteRule ^demand-generation\.html$        /b2b-demand-generation [L,R=301]
+RewriteRule ^b2b-lead-generation\.html$      /lead-generation-services/ [L,R=301]
+RewriteRule ^data-enrichment\.html$          /best-data-enrichment-services-and-agencies/ [L,R=301]
 RewriteRule ^intent-data\.html$              /intent-data          [L,R=301]
 RewriteRule ^appointment-setting\.html$      /appointment-setting  [L,R=301]
 RewriteRule ^exhibitors-data\.html$          /exhibitors-data      [L,R=301]
 
 # Retired service name; data enrichment is the closest current equivalent.
-RewriteRule ^data-segmentation-services(?:\.html)?$ /data-enrichment [L,R=301]
+RewriteRule ^data-segmentation-services(?:\.html)?$ /best-data-enrichment-services-and-agencies/ [L,R=301]
+
+# Service pages moved to new URLs in the SEO metadata update.
+RewriteRule ^b2b-lead-generation/?$          /lead-generation-services/ [L,R=301]
+RewriteRule ^data-enrichment/?$              /best-data-enrichment-services-and-agencies/ [L,R=301]
+RewriteRule ^demand-generation/?$            /b2b-demand-generation [L,R=301]
 
 # ---------------------------------------------------------------------------
-# 3. One URL per page: /about-us/ -> /about-us (the canonical form).
+# 3. One URL per page. Most pages drop the trailing slash
+#    (/about-us/ -> /about-us); the pages listed in src/seo/urls.js are
+#    published with one instead (/services -> /services/).
 # ---------------------------------------------------------------------------
+RewriteRule ^(services|lead-generation-services|best-data-enrichment-services-and-agencies)$ /$1/ [L,R=301]
+
 RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} !^/(?:services|lead-generation-services|best-data-enrichment-services-and-agencies)/$
 RewriteRule ^(.+)/$ /$1 [L,R=301]
 
 # ---------------------------------------------------------------------------

@@ -631,7 +631,7 @@ a:hover {
 }
 
 /* Demand Generation's description needs three lines to show in full. */
-.dm-mega-item[href="/demand-generation"] .dm-mega-item-desc {
+.dm-mega-item[href="/b2b-demand-generation"] .dm-mega-item-desc {
     -webkit-line-clamp: 3;
 }
 

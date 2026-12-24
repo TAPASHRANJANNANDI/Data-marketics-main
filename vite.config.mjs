@@ -18,6 +18,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import { SOCIAL_URLS } from './src/data/social.js';
 import { seoData, SITE_URL as SEO_SITE_URL } from './src/seo/seoData.js';
+import { publicPath } from './src/seo/urls.js';
 import {
   SOCIAL_IMAGE_ALT,
   ogImageSlug,
@@ -33,8 +34,7 @@ const SEO_BY_PATH = Object.fromEntries(
   Object.values(seoData).map(entry => [entry.path, entry])
 );
 
-const seoCanonical = (pagePath) =>
-  pagePath === '/' ? `${SEO_SITE_URL}/` : `${SEO_SITE_URL}${pagePath.replace(/\/+$/, '')}`;
+const seoCanonical = (pagePath) => `${SEO_SITE_URL}${publicPath(pagePath)}`;
 
 const escapeSeo = (value) =>
   String(value)
@@ -208,9 +208,9 @@ fs.writeFileSync(
   'services': 'Services.jsx',
   'contact': 'Contact.jsx',
 
-  'demand-generation': 'DemandGeneration.jsx',
-  'b2b-lead-generation': 'B2BLeadGeneration.jsx',
-  'data-enrichment': 'DataEnrichment.jsx',
+  'b2b-demand-generation': 'DemandGeneration.jsx',
+  'lead-generation-services': 'B2BLeadGeneration.jsx',
+  'best-data-enrichment-services-and-agencies': 'DataEnrichment.jsx',
   'intent-data': 'IntentData.jsx',
   'appointment-setting': 'AppointmentSetting.jsx',
   'exhibitors-data': 'ExhibitorsData.jsx',
@@ -229,8 +229,8 @@ fs.writeFileSync(
 // Existing FAQ locations for pages not using shared FAQ files.
 const faqFiles = {
   '/appointment-setting': 'AppointmentSetting.jsx',
-  '/b2b-lead-generation': 'B2BLeadGeneration.jsx',
-  '/data-enrichment': 'DataEnrichment.jsx',
+  '/lead-generation-services': 'B2BLeadGeneration.jsx',
+  '/best-data-enrichment-services-and-agencies': 'DataEnrichment.jsx',
   '/intent-data': 'IntentData.jsx',
 
   '/industries/finance': 'industries/FinanceIndustry.jsx',

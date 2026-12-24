@@ -36,9 +36,9 @@ const CARDS = {
     '/blog': ['Data Marketics Blog', 'Practical guides on B2B data, prospecting and pipeline growth.'],
     '/privacy-policy': ['Privacy Policy', 'How we collect, use and protect information.'],
 
-    '/b2b-lead-generation': ['B2B Lead Generation', 'Qualified leads that match your ideal customer profile.'],
-    '/demand-generation': ['Demand Generation', 'Build awareness and interest before buyers are ready.'],
-    '/data-enrichment': ['Data Enrichment', 'Fill the gaps in your CRM and keep records accurate.'],
+    '/lead-generation-services': ['B2B Lead Generation', 'Qualified leads that match your ideal customer profile.'],
+    '/b2b-demand-generation': ['Demand Generation', 'Build awareness and interest before buyers are ready.'],
+    '/best-data-enrichment-services-and-agencies': ['Data Enrichment', 'Fill the gaps in your CRM and keep records accurate.'],
     '/intent-data': ['Intent Data', 'Find the accounts already researching what you sell.'],
     '/technographic-data': ['Technographic Data', 'Target accounts by the technology they actually run.'],
     '/appointment-setting': ['Appointment Setting', 'Qualified meetings booked into your sales calendar.'],

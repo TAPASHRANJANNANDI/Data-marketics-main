@@ -11,9 +11,9 @@ import SocialLinks from './SocialLinks';
 // needs to find and rank them — previously only five pages were reachable
 // from the footer.
 const SERVICE_LINKS = [
-    { to: '/b2b-lead-generation', label: 'B2B Lead Generation' },
-    { to: '/demand-generation', label: 'Demand Generation' },
-    { to: '/data-enrichment', label: 'Data Enrichment' },
+    { to: '/lead-generation-services/', label: 'B2B Lead Generation' },
+    { to: '/b2b-demand-generation', label: 'Demand Generation' },
+    { to: '/best-data-enrichment-services-and-agencies/', label: 'Data Enrichment' },
     { to: '/intent-data', label: 'Intent Data' },
     { to: '/technographic-data', label: 'Technographic Data' },
     { to: '/appointment-setting', label: 'Appointment Setting' },
@@ -31,7 +31,7 @@ const INDUSTRY_LINKS = [
 const COMPANY_LINKS = [
     { to: '/about-us', label: 'About Us' },
     { to: '/features', label: 'Features' },
-    { to: '/services', label: 'Our Services' },
+    { to: '/services/', label: 'Our Services' },
     { to: '/blog', label: 'Blog' },
     { to: '/contact', label: 'Contact Us' },
     { to: '/sitemap', label: 'Sitemap' },

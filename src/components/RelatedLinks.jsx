@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen } from 'lucide-react';
 import blogs from '../data/blogs';
 import { SERVICES } from '../data/services';
+import { publicPath } from '../seo/urls';
 
 // Two-way internal linking between the blog and the service pages. Crawlers
 // discover and weigh pages by the links pointing at them, and before this the
@@ -68,7 +69,7 @@ export function RelatedServices({ paths = [] }) {
             <div className="row g-3">
                 {services.map(path => (
                     <div key={path} className="col-12 col-md-6">
-                        <Link to={path} style={card}>
+                        <Link to={publicPath(path)} style={card}>
                             <p style={cardTitle}>
                                 {SERVICES[path].label} <ArrowRight size={15} />
                             </p>

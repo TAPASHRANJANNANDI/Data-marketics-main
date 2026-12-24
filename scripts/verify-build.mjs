@@ -79,7 +79,7 @@ await new Promise(resolve => server.listen(PORT, '127.0.0.1', resolve));
 const browser = await puppeteer.launch({ args: ['--no-sandbox'] });
 const failures = [];
 
-const ROUTES = ['/', '/about-us', '/services', '/b2b-lead-generation', '/contact', '/blog', '/blog/how-to-choose-a-b2b-data-provider', '/industries/healthcare'];
+const ROUTES = ['/', '/about-us', '/services/', '/lead-generation-services/', '/best-data-enrichment-services-and-agencies/', '/b2b-demand-generation', '/contact', '/blog', '/blog/how-to-choose-a-b2b-data-provider', '/industries/healthcare'];
 
 for (const route of ROUTES) {
     const page = await browser.newPage();

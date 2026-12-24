@@ -230,7 +230,7 @@ function CTA({ title, text }) {
                     <Link to="/contact" className="theme-btn2" style={{ background: '#ffffff', color: '#0d7377' }}>
                         Contact Sales
                     </Link>
-                    <Link to="/services" style={{
+                    <Link to="/services/" style={{
                         display: 'inline-flex', alignItems: 'center', gap: '6px',
                         color: '#fff', textDecoration: 'none', fontWeight: 700, fontSize: '15px',
                         padding: '12px 18px', border: '1.5px solid rgba(255,255,255,0.4)', borderRadius: '999px',

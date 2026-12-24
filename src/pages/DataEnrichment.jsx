@@ -54,7 +54,7 @@ const DataEnrichment = () => {
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content="Data Enrichment Services | Improve CRM Data Accuracy" />
                 <meta name="twitter:description" content="Enhance your CRM with accurate and enriched B2B contact data to improve campaign performance." />
-                <script type="application/ld+json">{pageSchema('/data-enrichment', { faqs })}</script>
+                <script type="application/ld+json">{pageSchema('/best-data-enrichment-services-and-agencies', { faqs })}</script>
             </Helmet>
 
             {/* Hero */}
@@ -342,7 +342,7 @@ const DataEnrichment = () => {
 
             {/* Posts that cover this service, so the blog and the
                 service pages link to each other in both directions. */}
-            <RelatedPosts service="/data-enrichment" />
+            <RelatedPosts service="/best-data-enrichment-services-and-agencies" />
         </>
     );
 };
