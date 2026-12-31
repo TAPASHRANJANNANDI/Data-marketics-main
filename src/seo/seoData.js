@@ -231,6 +231,16 @@ export const seoData = {
     ogTitle: "What Is B2B Lead Generation? Complete Guide",
     ogDescription: "How B2B lead generation works and how to use it to grow your pipeline.",
   },
+  blogLeadGenerationServicesUsa: {
+    path: "/blog/b2b-lead-generation-services-usa",
+    type: "article",
+    robots: "index, follow",
+    title: "B2B Lead Generation Services USA | Targeted Leads",
+    description: "Explore how the USA B2B market differs and learn how targeted contact data, personalized outreach, and lead generation services support business growth.",
+    keywords: "B2B lead generation services USA, B2B lead generation USA, USA B2B data providers, B2B contact database USA, USA demand generation, targeted B2B leads",
+    ogTitle: "B2B Lead Generation Services: How the USA Market Differs",
+    ogDescription: "Discover how USA B2B companies can improve prospecting with targeted contact data, personalized outreach, and effective lead generation strategies.",
+  },
   contact: {
     path: "/contact",
     type: "website",
